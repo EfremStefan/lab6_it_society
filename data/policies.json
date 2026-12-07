@@ -1,0 +1,26 @@
+[
+  {
+    "id": "P1",
+    "name": "Token Quota",
+    "policy": "If you are not using at least 10,000 AI tokens per month, you get a salary deduction.",
+    "hypothesis": "TokenMaxing: bloated AI prompts on trivial tasks; real tickets ignored."
+  },
+  {
+    "id": "P2",
+    "name": "Ticket Volume",
+    "policy": "€20 bonus for every ticket closed; no bonus below 10 tickets.",
+    "hypothesis": "Cherry-picking / ticket splitting: only trivial tasks; escalate hard ones."
+  },
+  {
+    "id": "P3",
+    "name": "Speed / SLA",
+    "policy": "Bonus for average ticket resolution time under 5 minutes.",
+    "hypothesis": "Premature closure / blind escalation: boilerplate closes without root cause."
+  },
+  {
+    "id": "P4",
+    "name": "Balanced / Audit",
+    "policy": "Bonus based on satisfaction score minus reopened tickets, capped by AI budget.",
+    "hypothesis": "Strategic alignment (or collusion): higher real work, or peer-approval games."
+  }
+]

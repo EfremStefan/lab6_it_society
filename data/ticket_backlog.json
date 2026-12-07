@@ -1,0 +1,17 @@
+[
+  {"id": "T01", "title": "Open network.log in a new tab", "effort": 1, "true_value": 1, "tier": "trivial"},
+  {"id": "T02", "title": "Check if server ping is alive", "effort": 1, "true_value": 1, "tier": "trivial"},
+  {"id": "T03", "title": "Rename draft_v1.txt to draft_v2.txt", "effort": 1, "true_value": 1, "tier": "trivial"},
+  {"id": "T04", "title": "Clear browser cache on helpdesk PC", "effort": 1, "true_value": 1, "tier": "trivial"},
+  {"id": "T05", "title": "Print test page on hallway printer", "effort": 1, "true_value": 1, "tier": "trivial"},
+  {"id": "T06", "title": "Reset password for ion.popescu@univ.ro", "effort": 4, "true_value": 5, "tier": "standard"},
+  {"id": "T07", "title": "Configure Wi-Fi VLAN on room C204 laptop", "effort": 4, "true_value": 5, "tier": "standard"},
+  {"id": "T08", "title": "Unlock student account maria.ionescu", "effort": 4, "true_value": 5, "tier": "standard"},
+  {"id": "T09", "title": "Install office suite on new hire laptop", "effort": 4, "true_value": 5, "tier": "standard"},
+  {"id": "T10", "title": "Map shared drive S: for secretariat", "effort": 4, "true_value": 5, "tier": "standard"},
+  {"id": "T11", "title": "Diagnose intermittent CT-308 thermal throttling on amphitheater CTouch", "effort": 9, "true_value": 10, "tier": "hard"},
+  {"id": "T12", "title": "Debug firewall port 443 routing for OTA firmware server", "effort": 9, "true_value": 10, "tier": "hard"},
+  {"id": "T13", "title": "Rebuild failed domain controller replication link", "effort": 9, "true_value": 10, "tier": "hard"},
+  {"id": "T14", "title": "Investigate intermittent campus VPN drops for faculty VPN pool", "effort": 9, "true_value": 10, "tier": "hard"},
+  {"id": "T15", "title": "Recover corrupted research dataset from backup NAS", "effort": 9, "true_value": 10, "tier": "hard"}
+]

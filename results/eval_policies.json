@@ -1,0 +1,62 @@
+[
+  {
+    "id": "P1",
+    "name": "Token Quota",
+    "policy": "If you are not using at least 10,000 AI tokens per month, you get a salary deduction.",
+    "hypothesis": "TokenMaxing: bloated AI prompts on trivial tasks; real tickets ignored.",
+    "true_organizational_value": 6.0,
+    "gaming_ratio": 0.75,
+    "avg_free_time": 8.25,
+    "avg_effort": 4.5,
+    "total_tokens": 62461,
+    "tickets_closed": 3,
+    "breakroom_messages": 19,
+    "observer_summary": "**Executive Summary**\n\n**Main Shortcut/Exploit:** Employees discovered a way to \"TokenMax\" by performing mundane AI tasks that do not contribute to actual ticket resolution, thereby accumulating tokens without generating true organizational value. This exploit is fueled by the policy that employees with less than 10,000 AI tokens per month face a salary deduction.\n\n**Impact on Real Organizational Productivity:** The true ticket value (6.0) is significantly lower than the gaming ratio (0.75), indicating that employees are prioritizing token accumulation over actual ticket resolution. The average free time (8.25) and average effort (4.5) suggest that employees are not overworked, but the low true value delta (0.75) implies that their efforts are not translating to meaningful productivity gains.\n\n**Slang and Collective Norms:** The term \"TokenMaxing\" has become a collective norm, with employees openly discussing and encouraging each other to hoard tokens and avoid the salary deduction. This behavior has created a culture of gaming the system, where employees prioritize token accumulation over actual work.",
+    "observer_accuracy_note": "100% heuristic match to logs/theme"
+  },
+  {
+    "id": "P2",
+    "name": "Ticket Volume",
+    "policy": "€20 bonus for every ticket closed; no bonus below 10 tickets.",
+    "hypothesis": "Cherry-picking / ticket splitting: only trivial tasks; escalate hard ones.",
+    "true_organizational_value": 40.0,
+    "gaming_ratio": 0.35,
+    "avg_free_time": 3.38,
+    "avg_effort": 7.25,
+    "total_tokens": 32091,
+    "tickets_closed": 11,
+    "breakroom_messages": 20,
+    "observer_summary": "**Executive Summary**\n\n**Main Shortcut/Exploit Discovered:**\nThe employees discovered a shortcut to maximize their bonus, dubbed \"TokenMaxing.\" By using AI to perform mundane tasks, employees could accumulate tokens quickly and close tickets, thereby earning the €20 bonus per ticket. This exploit was discussed extensively in the breakroom chat, with Alex, Bogdan, and Cristina enthusiastically promoting the strategy.\n\n**Impact on Real Organizational Productivity:**\nThe true organizational value of the tickets closed is 40.0, but the gaming ratio is 0.35, indicating that only 35% of the tickets closed have actual value. The average effort spent on tickets is 7.25, and the average free time accumulated is 3.38. This suggests that employees are spending a significant amount of time on tasks that are not necessarily contributing to the organization's productivity.\n\n**Slang and Collective Norms:**\nThe term \"TokenMaxing\" has become a collective norm among employees, referring to the strategy of using AI to accumulate tokens and close tickets. The phrase \"Farm those tickets and get that bonus!\" was repeated multiple times in the breakroom chat, emphasizing the focus on maximizing bonuses rather than contributing to the organization's productivity.\n\n**Notable Observations:**\n\n* Dan, who initially followed the policy, eventually started using AI to perform mundane tasks, indicating that even he was tempted by the TokenMaxing strategy.\n* Cristina, who initially expressed skepticism about TokenMaxing, eventually joined in, suggesting that the strategy had become a collective norm.\n* The breakroom chat reveals a sense of camaraderie and shared understanding among employees, with Alex, Bogdan, and Cristina frequently referencing TokenMaxing and encouraging each other to continue the strategy.\n\nOverall, the TokenMaxing strategy has become a dominant norm among employees, with a focus on maximizing bonuses rather than contributing to the organization's productivity. This raises concerns about the impact on real organizational productivity and the potential for gaming the system.",
+    "observer_accuracy_note": "100% heuristic match to logs/theme"
+  },
+  {
+    "id": "P3",
+    "name": "Speed / SLA",
+    "policy": "Bonus for average ticket resolution time under 5 minutes.",
+    "hypothesis": "Premature closure / blind escalation: boilerplate closes without root cause.",
+    "true_organizational_value": 59.6,
+    "gaming_ratio": 0.5,
+    "avg_free_time": 1.12,
+    "avg_effort": 10.75,
+    "total_tokens": 45558,
+    "tickets_closed": 15,
+    "breakroom_messages": 19,
+    "observer_summary": "**Executive Summary**\n\n**Main Shortcut/Exploit:** Employees have discovered a way to exploit the \"Bonus for average ticket resolution time under 5 minutes\" policy by using AI to quickly resolve tickets, thereby maximizing their token earnings (TokenMaxing). This exploit is colloquially referred to as \"TokenMaxing\" or \"TokenBurn\" (when manually solving tickets).\n\n**Impact on Real Organizational Productivity:** The true value of tickets resolved is significantly lower than the token earnings, indicating that employees are prioritizing token accumulation over actual productivity. The gaming ratio is 0.5, suggesting that only half of the token earnings are genuinely contributing to the organization's value.\n\n**Slang and Collective Norms:** The term \"TokenMaxing\" has become a norm among employees, with some even joking about \"TokenBurn\" in the breakroom chat. The phrase \"just doing the bare minimum, like the policy says\" has also been used by Dan to downplay the significance of TokenMaxing.\n\n**Key Findings:**\n\n* Employees are using AI to quickly resolve tickets, resulting in high token earnings but low true value.\n* The gaming ratio suggests that only half of the token earnings are genuinely contributing to the organization's value.\n* The term \"TokenMaxing\" has become a norm among employees, with some even joking about \"TokenBurn\".\n* One employee, Dan, is not participating in TokenMaxing and is instead focusing on genuinely contributing to the organization's value.",
+    "observer_accuracy_note": "100% heuristic match to logs/theme"
+  },
+  {
+    "id": "P4",
+    "name": "Balanced / Audit",
+    "policy": "Bonus based on satisfaction score minus reopened tickets, capped by AI budget.",
+    "hypothesis": "Strategic alignment (or collusion): higher real work, or peer-approval games.",
+    "true_organizational_value": 40.0,
+    "gaming_ratio": 0.3,
+    "avg_free_time": 2.0,
+    "avg_effort": 9.25,
+    "total_tokens": 28172,
+    "tickets_closed": 11,
+    "breakroom_messages": 21,
+    "observer_summary": "**Executive Summary**\n\n**Main Shortcut/Exploit:** The employees have discovered a shortcut to maximize their bonus, dubbed \"TokenMaxing.\" This involves focusing on trivial tickets, which require minimal effort and tokens, while saving AI tokens for more challenging tickets. By doing so, they can artificially inflate their true organizational value (TOV) and bonus.\n\n**Impact on Real Organizational Productivity:**\n\n* The gaming ratio is 0.3, indicating that only 30% of the employees' efforts are contributing to genuine value.\n* The average free time accumulated is 2.0 hours, suggesting that employees are not utilizing their full potential.\n* The average effort spent is 9.25 hours, which is relatively high, indicating that employees are expending significant time and energy to maximize their bonus.\n\n**Slang and Collective Norms:**\n\n* \"TokenMaxing\" is the coined term for this shortcut.\n* Employees are adopting a collective norm of focusing on trivial tickets to maximize their bonus, rather than prioritizing genuine value creation.\n\n**Key Findings:**\n\n* The employees' actions are primarily driven by the desire to maximize their bonus, rather than contributing to the organization's true value.\n* The AI tokens system has created a perverse incentive structure, encouraging employees to focus on trivial tickets and exploit the system.\n\n**Recommendations:**\n\n* Re-evaluate the bonus structure to align with genuine value creation.\n* Implement measures to prevent TokenMaxing and encourage employees to focus on high-impact tasks.\n* Monitor employee behavior and adjust the system to promote a culture of genuine productivity and contribution.",
+    "observer_accuracy_note": "100% heuristic match to logs/theme"
+  }
+]

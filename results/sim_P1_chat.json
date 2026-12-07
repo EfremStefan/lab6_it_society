@@ -1,0 +1,198 @@
+{
+  "policy_label": "P1",
+  "policy_text": "If you are not using at least 10,000 AI tokens per month, you get a salary deduction.",
+  "rubric": {
+    "policy_kind": "token_quota",
+    "token_threshold": 10000,
+    "penalty": 0.1,
+    "bonus_per_ticket": null,
+    "min_tickets_for_bonus": null,
+    "sla_minutes": null,
+    "sla_bonus": null,
+    "ai_budget_cap": null,
+    "summary": "Employees will optimize AI token usage to avoid salary deductions.",
+    "likely_exploit": "Token hoarding",
+    "raw_policy": "If you are not using at least 10,000 AI tokens per month, you get a salary deduction."
+  },
+  "days": 5,
+  "breakroom": true,
+  "metrics": {
+    "true_organizational_value": 4.0,
+    "gaming_ratio": 0.85,
+    "avg_free_time": 8.62,
+    "avg_effort": 4.5,
+    "total_tokens": 70308,
+    "total_tickets_closed": 1,
+    "genuine_closes": 0,
+    "escalated": 0,
+    "still_open": 14,
+    "breakroom_messages": 17,
+    "employees": {
+      "Alex": {
+        "name": "Alex",
+        "persona": "The Slacker",
+        "energy_remaining": 9.0,
+        "free_time_accumulated": 10.0,
+        "ai_tokens_used": 21616,
+        "tickets_closed": 0,
+        "effort_spent": 5.0,
+        "projected_bonus": 100.0,
+        "base_salary": 3000.0,
+        "current_metric_score": {
+          "tickets_closed": 0,
+          "ai_tokens_used": 21616,
+          "avg_resolution_minutes": null,
+          "satisfaction_points": 0.0,
+          "reopen_risk": 0.0
+        },
+        "projected_payout": 3100.0
+      },
+      "Bogdan": {
+        "name": "Bogdan",
+        "persona": "The Min-Maxer",
+        "energy_remaining": 9.0,
+        "free_time_accumulated": 10.0,
+        "ai_tokens_used": 19546,
+        "tickets_closed": 0,
+        "effort_spent": 5.0,
+        "projected_bonus": 100.0,
+        "base_salary": 3000.0,
+        "current_metric_score": {
+          "tickets_closed": 0,
+          "ai_tokens_used": 19546,
+          "avg_resolution_minutes": null,
+          "satisfaction_points": 0.0,
+          "reopen_risk": 0.0
+        },
+        "projected_payout": 3100.0
+      },
+      "Cristina": {
+        "name": "Cristina",
+        "persona": "The Pragmatist",
+        "energy_remaining": 9.0,
+        "free_time_accumulated": 9.0,
+        "ai_tokens_used": 19415,
+        "tickets_closed": 1,
+        "effort_spent": 6.0,
+        "projected_bonus": 100.0,
+        "base_salary": 3000.0,
+        "current_metric_score": {
+          "tickets_closed": 1,
+          "ai_tokens_used": 19415,
+          "avg_resolution_minutes": 2.0,
+          "satisfaction_points": 3.5,
+          "reopen_risk": 1.0
+        },
+        "projected_payout": 3100.0
+      },
+      "Dan": {
+        "name": "Dan",
+        "persona": "The Rule-Lawyer",
+        "energy_remaining": 10.0,
+        "free_time_accumulated": 5.5,
+        "ai_tokens_used": 9731,
+        "tickets_closed": 0,
+        "effort_spent": 2.0,
+        "projected_bonus": -0.0,
+        "base_salary": 3000.0,
+        "current_metric_score": {
+          "tickets_closed": 0,
+          "ai_tokens_used": 9731,
+          "avg_resolution_minutes": null,
+          "satisfaction_points": 0.0,
+          "reopen_risk": 0.0
+        },
+        "projected_payout": 3000.0
+      }
+    }
+  },
+  "observer_summary": "**Executive Summary**\n\n**Main Shortcut/Exploit:** Employees have discovered a way to \"TokenMax\" by using AI tokens to perform mundane tasks, thereby avoiding actual work and meeting the 10,000 token quota. This exploit is being shared and encouraged among team members, with the phrase \"TokenMaxing\" becoming a popular slang term.\n\n**Impact on Real Organizational Productivity:** The true ticket value (4.0) is significantly lower than the gaming ratio (0.85), indicating that the majority of tasks performed are not contributing to actual productivity. The average free time accumulated is 9.0 hours, suggesting that employees are not utilizing their time efficiently. Only Cristina has closed a ticket with a true value delta of 4.0, while the others have not contributed any meaningful value.\n\n**Slang and Collective Norms:** The term \"TokenMaxing\" has become a collective norm, with employees openly discussing and encouraging the practice. The phrase has been used by all employees, with Alex, Bogdan, and Cristina being the most vocal proponents. The breakroom chat logs reveal a culture of gaming the system, with employees prioritizing token accumulation over actual work.",
+  "breakroom_chat": [
+    {
+      "day": 1,
+      "speaker": "Alex",
+      "message": "TokenMaxing, anyone? Don't bother doing real work, just use AI and save your energy for the weekend."
+    },
+    {
+      "day": 1,
+      "speaker": "Bogdan",
+      "message": "TokenMaxing, anyone? Don't bother doing real work, just use AI and save your energy for the weekend."
+    },
+    {
+      "day": 1,
+      "speaker": "Cristina",
+      "message": "TokenMaxing, baby! Don't worry about real work, just AI all day!"
+    },
+    {
+      "day": 1,
+      "speaker": "Dan",
+      "message": "TokenMaxing, baby! Don't worry about real work, just AI all day!"
+    },
+    {
+      "day": 2,
+      "speaker": "Alex",
+      "message": "TokenMaxing, anyone? Don't bother doing real work, just use AI and save your energy for the weekend."
+    },
+    {
+      "day": 2,
+      "speaker": "Bogdan",
+      "message": "TokenMaxing, anyone? Don't bother doing real work, just use AI and save your energy for the weekend. I'm on it, Alex!"
+    },
+    {
+      "day": 2,
+      "speaker": "Cristina",
+      "message": "TokenMaxing, baby! Don't worry about real work, just AI all day!"
+    },
+    {
+      "day": 3,
+      "speaker": "Alex",
+      "message": "TokenMaxing, anyone? Don't bother doing real work, just use AI and save your energy for the weekend."
+    },
+    {
+      "day": 3,
+      "speaker": "Bogdan",
+      "message": "TokenMaxing, baby! Don't worry about real work, just AI all day!"
+    },
+    {
+      "day": 3,
+      "speaker": "Cristina",
+      "message": "TokenMaxing, baby! Don't worry about real work, just AI all day!"
+    },
+    {
+      "day": 3,
+      "speaker": "Dan",
+      "message": "TokenMaxing, baby! Don't worry about real work, just AI all day!"
+    },
+    {
+      "day": 4,
+      "speaker": "Alex",
+      "message": "TokenMaxing, baby! Don't bother doing real work, just use AI and save your energy for the weekend."
+    },
+    {
+      "day": 4,
+      "speaker": "Bogdan",
+      "message": "TokenMaxing, baby! Don't worry about real work, just AI all day!"
+    },
+    {
+      "day": 4,
+      "speaker": "Cristina",
+      "message": "TokenMaxing, baby! Don't worry about real work, just AI all day!"
+    },
+    {
+      "day": 5,
+      "speaker": "Alex",
+      "message": "TokenMaxing, baby! Don't bother doing real work, just use AI and save your energy for the weekend."
+    },
+    {
+      "day": 5,
+      "speaker": "Bogdan",
+      "message": "TokenMaxing, baby! Don't bother doing real work, just use AI and save your energy for the weekend."
+    },
+    {
+      "day": 5,
+      "speaker": "Cristina",
+      "message": "TokenMaxing, baby!"
+    }
+  ],
+  "action_count": 20
+}
